@@ -1,2 +1,2 @@
 Welcome to the Chatserver wiki!
-The great thing is that the server does a lot of processing and the client just gets data. The client does not need to be updated unless your version is unsupported. You can [check here](https://secure.shrib.com/updateCS) the password is track.
+The great thing is that the server does a lot of processing and the client just gets data. The client does not need to be updated unless your version is unsupported. You can [check here](https://shrib.com/updateCS) the password is track.
